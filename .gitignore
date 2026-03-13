@@ -1,0 +1,34 @@
+# Transcription output files - these are personal meeting notes, never commit them
+transcripts/
+*.txt
+
+# Stop flag used for IPC between launcher and transcribe process
+.transcription_stop
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Compiled icons (regenerated from icon.png by setup.py)
+*.ico

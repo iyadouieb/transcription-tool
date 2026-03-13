@@ -1,0 +1,5 @@
+- [x] Project structure created
+- [x] Main transcription script implemented
+- [x] Dependencies configured
+- [ ] Dependencies installed (run: pip install -r requirements.txt)
+- [ ] Tool tested
